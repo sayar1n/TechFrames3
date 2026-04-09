@@ -1,0 +1,11 @@
+{
+  "name": "frames3-task-config-security-di",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
+
